@@ -271,3 +271,10 @@ details.abstract-toggle[open] summary { margin-bottom: 8px; }
   font-size: 0.95rem;
   color: var(--ink-soft);
 }
+
+/* Publication status line under paper titles */
+.paper .status {
+  margin: -0.25rem 0 0.5rem;  /* sit close to the title */
+  font-size: 0.9rem;
+  color: #555;                /* muted, secondary to the title */
+}
